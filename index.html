@@ -199,7 +199,7 @@
   .messenger-pill {
     background: #f4ead6;
     border-radius: 14px;
-    padding: 10px 8px;
+    padding: 12px 8px;
     text-align: center;
     font-size: 12px;
     line-height: 1.4;
@@ -211,7 +211,7 @@
     font-family: 'Jua', sans-serif;
     font-size: 14px;
     color: var(--ink);
-    margin-bottom: 2px;
+    margin-bottom: 0;
   }
 
   .letter-date {
@@ -354,15 +354,12 @@
       <div class="messenger-strip">
         <div class="messenger-pill">
           <strong>🐥 꽉</strong>
-          "꽉시·꽥시 대표로 왔어!"
         </div>
         <div class="messenger-pill">
           <strong>🤖 짱</strong>
-          "두근두근 전송 완료!"
         </div>
         <div class="messenger-pill">
           <strong>🐶 땡</strong>
-          "짱시 감동할 준비 됐지?"
         </div>
       </div>
 
@@ -378,24 +375,6 @@
 p.s 이러다 우리 나중에 아기 생겨도 태명 꽉시 될 듯.</div>
 
       <div class="letter-sign">항상 고맙고 사랑하는 땡시가 💛</div>
-
-      <div class="coupons">
-        <h3 class="coupons-title">💌 땡시의 작은 약속 도장 (눌러서 확인!)</h3>
-        <div class="coupon-list">
-          <button type="button" class="coupon" data-coupon>
-            <span>🤍 어떤 날에도 무조건 짱시 편 되어주기</span>
-            <span class="stamp-badge">꾹 누르기</span>
-          </button>
-          <button type="button" class="coupon" data-coupon>
-            <span>💍 2027.08.28까지 행복하게 같이 준비하기</span>
-            <span class="stamp-badge">꾹 누르기</span>
-          </button>
-          <button type="button" class="coupon" data-coupon>
-            <span>🍻 오늘 도쿄·하코네 야식은 땡시가 쏘기</span>
-            <span class="stamp-badge">꾹 누르기</span>
-          </button>
-        </div>
-      </div>
     </article>
   </section>
 </main>
@@ -439,13 +418,6 @@ p.s 이러다 우리 나중에 아기 생겨도 태명 꽉시 될 듯.</div>
     }
   });
 
-  document.querySelectorAll('[data-coupon]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const stamped = btn.classList.toggle('stamped');
-      const badge = btn.querySelector('.stamp-badge');
-      badge.textContent = stamped ? '약속 완료 ♥' : '꾹 누르기';
-    });
-  });
 </script>
 </body>
 </html>
